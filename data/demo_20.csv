@@ -1,0 +1,97 @@
+index,imagepath,answer,category,Hint,Question,Choices,difficult
+1,images/0.jpg,B,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.",The steady state output \( V_{out} \) of the circuit shown below will,"A. saturate to \( +V_{DD} \)
+B. saturate to \( -V_{EE} \)
+C. become equal to 0.1 V
+D. become equal to -0.1 V",easy
+315,images/314.jpg,A,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end. an integer answer and provide the final value, e.g., 1, 2, 3, at the end.
+Hint: Please answer the question requiring an integer answer and provide the final value, e.g., 1, 2, 3, at the end.","In the circuit shown in <image>, the silicon npn transistor \( Q \) has a very high value of \( \beta \). The required value of \( R_2 \) (in \( \mathrm{k} \Omega \)) to produce \( I_c = 1 \mathrm{~mA} \) is","A. 40
+B. 41
+C. 42
+D. 39",easy
+647,images/646.jpg,A,SS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","The pole-zero diagram of a causal and stable discrete-time system is shown in the figure. The zero at the origin has multiplicity 4. The impulse response of the system is \( h[n] \). If \( h[0] = 1 \), we can conclude:","A. \( h[n] \) is real for all \( n \)  
+B. \( h[n] \) is purely imaginary for all \( n \)  
+C. \( h[n] \) is real for only even \( n \)  
+D. \( h[n] \) is purely imaginary for only odd \( n \)",easy
+1014,images/1013.jpg,C,EMag,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","As shown in the image, a rectangular metal wire loop moves with velocity \( \vec{v} \) from a field-free region into a uniform magnetic field, and then exits the magnetic field back into a field-free region. Neglecting the self-inductance of the loop, which of the following graphs correctly represents the relationship between the induced current in the loop and time? (The time starts from the moment the loop just enters the magnetic field, with \( I \) being positive in the clockwise direction)","A. graph A  
+B. graph B  
+C. graph C  
+D. graph D",easy
+1379,images/1378.jpg,B,AC,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","In the AC circuit shown in figure, the power frequency is 50Hz, the inductance \( L = \frac{3}{314} \) H, and the capacitance \( C = _x000C_rac{1}{314} \) F. The impedance \( |Z| \) of this circuit is ( )
+","A. 1??
+B. 2??
+C. 3??
+D. 4??",easy
+1795,images/1794.jpg,E,SS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","The diagrams in <image> A. represent systems with poles (indicated by x??s) but no zeros. The scale for each diagram is indicated by the circle, which has unit radius.
+Which (if any) of X_1(z) through X_4(z) could represent a system with the unit-sample response in <image> B.?","A. 1
+B. 2
+C. 3
+D. 4
+E. none",easy
+2166,images/2165.jpg,B,PEPS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.",A DC series motor fed from rated supply voltage is overloaded and its magnetic circuit is saturated. The torque-speed characteristic of this motor will be approximately represented by which curve of below figure?,"A. Curve A
+B. Curve B
+C. Curve C
+D. Curve D",easy
+2505,images/2504.jpg,D,DLC,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","In the SR latch shown in the <image>, the circuit fails to work as desired. The SR latch can be made functional by changing
+
+","A. NOR gates to NAND gates  
+B. inverters to buffers  
+C. NOR gates to NAND gates and inverters to buffers  
+D. 5 V to ground",easy
+3,images/2.jpg,B,PEPS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end. ","A resistive DC load receives pulse-width modulated (PWM) power from a controller circuit, and an oscilloscope shows the load voltage waveform as such shown in the image. Calculate the average power dissipated by the load, assuming a load resistance of 1.8 ??, as shown in the figure. The average power dissipated by the load is ____","A. 1.7
+B. 1.5
+C. 1.4
+D. 1.6__W.",medium
+386,images/385.jpg,B,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","For the operational amplifier circuit shown, the output saturation voltages are ??15V. The upper and lower threshold voltages for the circuit are, respectively, _______.","A. +5V and -5V  
+B. +7V and -3V  
+C. +3V and -7V  
+D. +3V and -3V",medium
+748,images/747.jpg,D,CorS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","Given a nonlinear control system as shown in <image>, determine whether the system will produce sustained oscillations. If sustained oscillations occur, determine their frequency and amplitude.","A. Amplitude: \( A = \frac{4}{\pi} \), Oscillation frequency: \( \omega = \sqrt{2} \)  
+B. Amplitude: \( A = \frac{3}{\pi} \), Oscillation frequency: \( \omega = \sqrt{3} \)  
+C. Amplitude: \( A = \frac{4}{\pi} \), Oscillation frequency: \( \omega = \sqrt{2.5} \)  
+D. Amplitude: \( A = \frac{4}{\pi} \), Oscillation frequency: \( \omega = \sqrt{3} \)",medium
+1109,images/1108.jpg,B,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end. ","For the MOSFET \( M_1 \) shown in <image>, assume \(\frac{W}{L}=2\), \(V_{DD}=2.0 \text{ V}\), \(\mu_N C_{OX}=100 \mu \text{A} / \text{V}^2\), and \(V_{TH}=0.5 \text{ V}\). The transistor \( M_1 \) switches from saturation region to linear region when \( V_{in} \) (in Volts) is","A. 1.7
+B. 1.5
+C. 1.4
+D. 1.6",medium
+1497,images/1496.jpg,A,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end. an integer answer and provide the final value, e.g., 1, 2, 3, at the end.
+Hint: Please answer the question requiring an integer answer and provide the final value, e.g., 1, 2, 3, at the end.","In the circuit below, the operational amplifier is ideal. If \( V_1 = 10 \, \text{mV} \) and \( V_2 = 50 \, \text{mV} \), the output voltage \( V_{\text{out}} \) is ____","
+A. 400
+B. 401
+C. 402
+D. 399 mV.",medium
+1818,images/1817.jpg,D,PEPS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","The Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave ac output voltage (\(v_o\)) across an R-L load. Reference polarity of \(v_o\) and reference direction of the output current \(i_o\) are indicated in the figure. It is given that \(R = 3 \, \Omega\), \(L = 55.9 \, \text{mH}\).
+In the interval when \(v_o < 0\) and \(i_o > 0\) the pair of devices which conducts the load current is","A \(Q_1\), \(Q_2\) 
+B \(Q_3\), \(Q_4\) 
+C \(D_1\), \(D_2\) 
+D \(D_3\), \(D_4\)",medium
+2142,images/2141.jpg,B,CTNA,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","The ABCD parameters of an ideal n:1 transformer shown in the figure are \(\begin{bmatrix} n & 0 \\ 0 & x \end{bmatrix}\). The value of \( x \) will be  
+**","**  
+A. \( n \)  
+B. \( \frac{1}{n} \)  
+C. \( n^2 \)  
+D. \( \frac{1}{n^2} \)",medium
+2507,images/2506.jpg,C,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","In the circuit shown in <image>, the op-amps are ideal. Then \( V_{\text{out}} \) (in Volts) is
+
+","A. 4  
+B. 6  
+C. 8  
+D. 10",medium
+8,images/7.jpg,A,EMac,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","The voltage of the three electrodes of a silicon transistor measured with a multimeter is shown in the figure. It can be determined that the transistor is operating in ( )
+","A. Amplification state
+B. Cutoff state
+C. Reverse amplification state
+D. Saturation state",hard
+758,images/757.jpg,B,PEPS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","Bus 1 with voltage magnitude \( V_1 = 1.1 \, p.u. \) is sending reactive power \( Q_{12} \) towards bus 2 with voltage magnitude \( V_2 = 1 \, p.u. \) through a lossless transmission line of reactance \( X \). Keeping the voltage at bus 2 fixed at 1 p.u., the magnitude of voltage at bus 1 is changed so that the reactive power \( Q_{12} \) sent from bus 1 is increased by 20%. Real power flow through the line under both conditions is zero. The new value of the voltage magnitude, \( V_1 \), in p.u. (rounded off to 2 decimal places) at bus 1 is","A. 0.118  
+B. 1.12  
+C. 1  
+D. 0.82",hard
+1400,images/1399.jpg,B,CorS,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","A unity feedback system has an open loop transfer function, \( G(s) = \frac{K}{s^2} \). The root locus plot is","A. graph A  
+B. graph B  
+C. graph C  
+D. graph D",hard
+2080,images/2079.jpg,B,CTNA,"Please provide a detailed step-by-step solution and reasoning process for the following question. Include all necessary calculations, explanations, and logical deductions. Conclude your response with the final answer clearly indicated.e.g., A, B, C, D, at the end.","For the circuit shown in the figure, Thevenin's voltage and Thevenin's equivalent resistance at terminals \( a-b \) is  
+**","**  
+A. 5 V and 2??  
+B. 7.5 V and 2.5??  
+C. 4 V and 2??  
+D. 3 V and 2.5??",hard

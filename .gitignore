@@ -1,0 +1,30 @@
+# 评测结果（JSON/MD）
+results/*.json
+results/*.md
+!results/.gitkeep
+
+# 模型权重
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp
+*~

@@ -1,0 +1,55 @@
+# 数据盘根目录（AutoDL 数据盘挂载点）
+data_disk: "/root/autodl-tmp"
+model_cache_dir: "/root/autodl-tmp/models"
+
+models:
+  vllm_bf16:
+    name: "vllm-bf16"
+    description: "vLLM 部署 bf16 原始精度"
+    model_id: "Qwen/Qwen3-VL-8B-Instruct"
+    local_dir: "/root/autodl-tmp/models/Qwen3-VL-8B-Instruct"
+    dtype: "bfloat16"
+    port: 8000
+    vram_estimated_gb: 16
+    api_url: "http://localhost:8000/v1"
+    health_url: "http://localhost:8000/health"
+    extra_args: "--max-model-len 8192 --gpu-memory-utilization 0.90"
+
+  vllm_int4:
+    name: "vllm-awq-int4"
+    description: "vLLM 部署 AWQ Int4 量化"
+    model_id: "Qwen/Qwen3-VL-8B-Instruct-AWQ"
+    local_dir: "/root/autodl-tmp/models/Qwen3-VL-8B-Instruct-AWQ"
+    dtype: "auto"
+    port: 8001
+    vram_estimated_gb: 6
+    api_url: "http://localhost:8001/v1"
+    health_url: "http://localhost:8001/health"
+    extra_args: "--max-model-len 8192 --gpu-memory-utilization 0.90 --quantization awq"
+
+  llamacpp_gguf:
+    name: "llamacpp-gguf-q4km"
+    description: "llama.cpp 部署 Q4_K_M GGUF 量化"
+    model_id: "Qwen/Qwen3-VL-8B-Instruct-GGUF"
+    local_dir: "/root/autodl-tmp/models/Qwen3-VL-8B-Instruct-GGUF"
+    gguf_file: "qwen3-vl-8b-instruct-q4_k_m.gguf"
+    mmproj_file: "mmproj-Qwen3-VL-8B-Instruct-f16.gguf"
+    port: 8002
+    vram_estimated_gb: 6
+    api_url: "http://localhost:8002/v1"
+    health_url: "http://localhost:8002/health"
+    extra_args: "-ngl 99 -c 4096"
+
+# 评测参数
+eval:
+  num_demo_samples: 20
+  max_tokens: 512
+  timeout_sec: 120
+  max_retries: 3
+
+# 路径
+paths:
+  project_dir: "/root/task5_lightweight_eval"
+  data_dir: "/root/task5_lightweight_eval/data"
+  results_dir: "/root/task5_lightweight_eval/results"
+  llama_cpp_dir: "/root/llama.cpp"

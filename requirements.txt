@@ -1,0 +1,13 @@
+# AutoDL 预装: PyTorch 2.8.0, Python 3.12, CUDA 12.8
+# 以下为额外依赖，不包含 torch（使用预装版本避免版本冲突）
+
+openai>=1.0.0
+pandas>=2.0.0
+modelscope>=1.14.0
+pyyaml>=6.0
+pynvml>=11.0
+
+# vLLM (CUDA 12.8 向下兼容 CUDA 12.1 二进制)
+vllm>=0.6.0
+
+# 注意: llama.cpp 需从源码编译安装（见 scripts/01_setup_env.sh）
